@@ -87,9 +87,6 @@ Software engineer focused on Java development, full-stack web applications, and 
   <a href="https://github.com/KundaniBhanuprakash">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="mailto:">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
 </p>
 
 ---
