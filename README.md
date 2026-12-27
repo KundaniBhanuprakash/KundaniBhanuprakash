@@ -1,134 +1,101 @@
-<p align="center">
-  <img src="./developer-animation.png" width="1000" height="250"/>
-</p>
+<div align="center">
+
+# Bhanuprakash Kundani
+
+**Software Engineer | Java Developer | Full-Stack Web Developer**
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Java+Developer;Full-Stack+Web+Developer;DSA+%26+Problem+Solver;Building+Scalable+Solutions)](https://git.io/typing-svg)
+
+[![GitHub](https://img.shields.io/badge/GitHub-KundaniBhanuprakash-181717?style=for-the-badge&logo=github)](https://github.com/KundaniBhanuprakash)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/KundaniBhanuprakash/portfolio)
+
+</div>
+
+## About
+
+Software engineer focused on Java development, full-stack web applications, and practical problem solving. I enjoy writing clean, maintainable code and turning ideas into responsive, user-friendly products.
+
+- Java and object-oriented development
+- Full-stack development with modern web technologies
+- Data structures and algorithms practice
+- Continuous learning and collaborative development
+
+## Tech Stack
 
 <p align="center">
-  <img 
-    src="https://readme-typing-svg.herokuapp.com?size=28&color=00F7FF&center=true&vCenter=true&width=900&lines=Hi+I'm+Bhanuprakash+Kundani;Web+Stack+Learner;Open+to+Opportunities" 
-    alt="Typing SVG" 
-  />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,react,nodejs,express,html,css,python,mysql,postgresql,git,github,vscode&perline=7" />
 </p>
-
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Engineer;Java+Developer;Web+Stack+Learner;Passionate+about+Clean+Code" />
+
+**Languages:** Java, JavaScript, TypeScript, Python, HTML, CSS  
+**Frameworks and Libraries:** React, Express.js, Node.js  
+**Databases:** MySQL, PostgreSQL  
+**Tools:** Git, GitHub, VS Code
+
 </p>
 
----
+## Featured Projects
 
-## 👨‍💻 About Me
+| Project | Description | Technology |
+|---|---|---|
+| [Quiz Application](https://github.com/KundaniBhanuprakash/Quiz-App) | Interactive quiz platform with multiple-choice questions and score calculation. | HTML, CSS, JavaScript |
+| [Chat Assistant](https://github.com/KundaniBhanuprakash/chat-assistant) | Conversational web application for practical AI-assisted interactions. | TypeScript |
+| [Developer Portfolio](https://github.com/KundaniBhanuprakash/portfolio) | Responsive personal portfolio website. | HTML, CSS, JavaScript |
 
-- 💼 **Profession:** Software Engineer  
-- ☕ **Primary Language:** Java  
-- ❤️ **Passionate About:** Coding and building scalable software solutions  
-- 🚀 **Favorite Project:** Quiz Application *(ask me for more details!)*  
-- 🎯 **Motivation:** I enjoy the challenges of coding and I’m always eager to learn and grow  
+## Current Focus
 
----
+- Building scalable Java applications
+- Strengthening full-stack development skills
+- Solving data structures and algorithms problems
+- Writing clean, modular, and testable code
 
-## 🛠️ Top Skills
+## LeetCode
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,html,css,js,git,github,vscode,mysql" />
+<div align="center">
+
+<a href="https://leetcode.com/u/12139000890519/">
+  <img src="https://leetcard.jacoblin.cool/12139000890519?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode statistics" />
+</a>
+
+</div>
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=KundaniBhanuprakash&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=86400" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KundaniBhanuprakash&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Top languages" />
+
+</div>
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=KundaniBhanuprakash&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+</div>
+
+## Beyond Coding
+
+- Regular football player
+- Learning new technologies and development tools
+- Practicing problem solving and algorithmic thinking
+
+## Connect
+
+<p align="center">
+  <a href="https://github.com/KundaniBhanuprakash">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="mailto:">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
-
-```text
-Java (Core & Advanced)    ████████████████ 90%
-Software Development     ██████████████   85%
-Problem Solving          ██████████████   85%
-OOP Concepts             ███████████████  88%
-```
-
----
-
-## 🚀 Featured Project
-- 🧠 Quiz Application
-
-- A dynamic and interactive quiz platform built in Java, designed to enhance learning and evaluation.
-  
----
-
-## 📌 Features:
-
-- Multiple-choice questions
-
-- Score calculation
-
-- User-friendly interface
-
-- Modular & scalable design
-
-🔗 Check out my repositories for more projects!
 
 ---
 
 <div align="center">
 
-## 🧩 LeetCode Statistics
-
-<img 
-  src="https://leetcard.jacoblin.cool/12139000890519?theme=dark&font=Baloo&ext=heatmap" 
-  alt="LeetCode Stats"
-/>
+Open to software engineering opportunities, collaborative projects, and knowledge sharing.
 
 </div>
-
-
----
-
-## 🧠 Problem Solving
-
-- 🧩 Active on LeetCode
-- 🔁 Regular practice of DSA
-- ⚙️ Strong focus on Java-based solutions
-- 🎯 Improving algorithmic thinking daily
-
----
-
-## ⚽ Beyond Coding
-
-- ⚽ Playing football whenever I get the chance
-
-- 🧠 Learning new technologies
-
-- 💡 Improving problem-solving skills
-
-## 🌐 Connect With Me
-<p align="left"> <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank"> <img src="https://skillicons.dev/icons?i=linkedin" /> </a> </p>
-
----
-<div align="center">
-
-## 📊 GitHub Statistics
-
-<img
-  src="https://github-readme-stats.vercel.app/api?username=KundaniBhanuprakash&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400"
-/>
-
-
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=KundaniBhanuprakash&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400"
-/>
-
-</div>
-
-
----
-
-- Feel free to explore my repositories and reach out for collaboration or just to say hi!
-
-### 🛠️ Tech Stack
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,html,css,js,git,github,vscode,nodejs,mysql" />
-</p>
-
-[![Quiz App](https://github-readme-stats.vercel.app/api/pin/?username=KundaniBhanuprakash&repo=quiz-application&theme=tokyonight&cache_seconds=86400)](https://github.com/KundaniBhanuprakash/quiz-application)
-
-
-
-
-
-<!---
-KundaniBhanuprakash/KundaniBhanuprakash is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
