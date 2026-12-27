@@ -20,19 +20,33 @@ Software engineer focused on Java development, full-stack web applications, and 
 - Data structures and algorithms practice
 - Continuous learning and collaborative development
 
-## Tech Stack
+## Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,react,nodejs,express,html,css,python,mysql,postgresql,git,github,vscode&perline=7" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css&perline=6" />
 </p>
 
+| Area | Skills |
+|---|---|
+| **Programming Languages** | Java, JavaScript, TypeScript, Python, SQL |
+| **Frontend Development** | HTML5, CSS3, React, Responsive Web Design |
+| **Backend Development** | Node.js, Express.js, REST APIs |
+| **Databases** | MySQL, PostgreSQL, Relational Database Design |
+| **Core Computer Science** | Object-Oriented Programming, Data Structures, Algorithms, Problem Solving |
+| **Developer Tools** | Git, GitHub, VS Code, Postman |
+
 <p align="center">
-
-**Languages:** Java, JavaScript, TypeScript, Python, HTML, CSS  
-**Frameworks and Libraries:** React, Express.js, Node.js  
-**Databases:** MySQL, PostgreSQL  
-**Tools:** Git, GitHub, VS Code
-
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ## Featured Projects
@@ -46,7 +60,8 @@ Software engineer focused on Java development, full-stack web applications, and 
 ## Current Focus
 
 - Building scalable Java applications
-- Strengthening full-stack development skills
+- Developing full-stack React and Node.js applications
+- Strengthening TypeScript and API development skills
 - Solving data structures and algorithms problems
 - Writing clean, modular, and testable code
 
